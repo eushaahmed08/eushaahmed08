@@ -7,7 +7,7 @@
 <p align="center">
   🎓 Graduating Dec 2026 — Ahsanullah University of Science and Technology (AUST)<br>
   🧠 Data Structures & Algorithms · OOP · Systems Fundamentals<br>
-  🏆 ICPC Dhaka Regionalist 2025 · Published researcher (ICEEICT 2024)
+  🏆 ICPC Dhaka Regionalist 2025 & 2026 · Published researcher (ICEEICT 2024)
 </p>
 
 <p align="center">
@@ -54,19 +54,31 @@ I'm a final-year CS student who likes building reliable backends and solving har
 <!--CP_END-->
 
 **Achievements**
-- 🥇 ICPC Dhaka Regional Site 2025 — Ranked 122nd
+- [ICPC Asia Dhaka Regional 2026 Onsite](https://bapsoj.org/contests/icpc-onsite-2026/standings) — Ranked 76th of 276 (team AUST_0xDEADLEGACY)
+- [ICPC Dhaka Regional 2026 Preliminary](https://bapsoj.org/contests/icpc-26-preli/standings) — Ranked 42nd
+- ICPC Dhaka Regional Site 2025 — Ranked 122nd
 
 ---
 
 ### 🚀 Featured Projects
 
-#### [SkillBridge](https://github.com/Amirul026/SkillBridge) — Skill-Exchange Platform
-Designed the relational data model and REST API layer for user profiles, skill listings, and session matching. Structured the backend into modular auth, listings, and matching components.
+#### Smart Meter Theft and Attack Detection — Undergraduate Thesis (2026)
+A machine-learning detector that combines network traffic and household power-usage patterns to flag meters worth inspecting. Tested on homes the model had not seen: 13 households, 2,284 readings, simulated attacks, ROC-AUC 0.868. I led the theft-detection work in a team of three.
+
+`Python` `scikit-learn` `Docker`
+
+#### [SkillBridge](https://github.com/Amirul026/SkillBridge) — Skill-Learning Platform
+Team project where mentors run courses and live sessions. I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
 
 `Laravel` `PHP` `React.js` `Vite` `MySQL`
 
+#### [Kisti Track](https://github.com/eushaahmed08/kisti-track) — Loan-Instalment Payment Tracker (prototype)
+Bangla web app that reads a mobile-payment SMS, blocks duplicate transactions, and shows the payment stage. The lender side is simulated. Built with AI assistance.
+
+`JavaScript` `PWA`
+
 #### [Gears](https://github.com/eushaahmed08/Gears) — Tech-Focused E-Commerce Platform
-Designed NoSQL data models and REST APIs for the product catalog, cart, and order-management workflows. Frontend and backend are fully separated via defined API contracts.
+MERN store built by a team of two, with product search and filters, a cart, order management, an admin dashboard, and Braintree sandbox checkout.
 
 `Express.js` `React.js` `MongoDB` `JavaScript`
 
