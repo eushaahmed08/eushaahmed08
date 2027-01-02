@@ -81,16 +81,6 @@ A machine-learning detector that combines network traffic and household power-us
 
 `Python` `scikit-learn` `Docker`
 
-#### [Kisti Track](https://github.com/eushaahmed08/kisti-track) — Loan-Instalment Payment Tracker (prototype)
-Bangla web app that reads a mobile-payment SMS, blocks duplicate transactions, and shows the payment stage. The lender side is simulated. Built with AI assistance.
-
-`JavaScript` `PWA`
-
-#### [Gears](https://github.com/eushaahmed08/Gears) — Tech-Focused E-Commerce Platform
-MERN store built by a team of two, with product search and filters, a cart, order management, an admin dashboard, and Braintree sandbox checkout.
-
-`Express.js` `React.js` `MongoDB` `JavaScript`
-
 ---
 
 ### 📄 Publication
