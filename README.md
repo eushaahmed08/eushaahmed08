@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  🎓 Graduating Dec 2026 — Ahsanullah University of Science and Technology (AUST)<br>
+  🎓 Graduating January 2027 — Ahsanullah University of Science and Technology (AUST)<br>
   🧠 Data Structures & Algorithms · OOP · Systems Fundamentals<br>
   🏆 ICPC Dhaka Regionalist 2025 & 2026 · Published researcher (ICEEICT 2024)
 </p>
@@ -18,9 +18,9 @@
 
 ### 👋 About
 
-I'm a final-year CS student who likes building reliable backends and solving hard problems under time pressure. I enjoy designing clean data models and API contracts, and I use competitive programming to keep my fundamentals sharp.
+I'm a final-year CS student who builds and deploys web and AI software, using Claude as an AI coding tool. I like backend work and solving hard problems under time pressure, and I use competitive programming to keep my fundamentals sharp.
 
-📌 **Open to** backend / full-stack roles starting 2027.
+📌 **Open to** software engineering internships and backend / full-stack roles in 2027.
 📫 Best way to reach me: [eushaahmed08@gmail.com](mailto:eushaahmed08@gmail.com)
 
 ---
@@ -28,7 +28,7 @@ I'm a final-year CS student who likes building reliable backends and solving har
 ### 🧰 Tech Stack
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=cpp,c,python,java,js" />
+<img src="https://skillicons.dev/icons?i=cpp,c,cs,python,java,js,ts,php" />
 
 **Frontend & Mobile**<br>
 <img src="https://skillicons.dev/icons?i=react,flutter" />
@@ -37,7 +37,7 @@ I'm a final-year CS student who likes building reliable backends and solving har
 <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet" />
 
 **Databases & Tools**<br>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,git" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,docker,git" />
 
 ---
 
@@ -62,15 +62,24 @@ I'm a final-year CS student who likes building reliable backends and solving har
 
 ### 🚀 Featured Projects
 
+#### [Uthan](https://uthan.onrender.com/) — AI Learning Platform
+Lessons with an AI helper that answers only from the lesson and shows the lines it used, plus quizzes and live video classes. I led this rebuild of my team project [SkillBridge](https://github.com/Amirul026/SkillBridge), using Claude as an AI coding tool. In the original, I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
+
+**[Try the live demo](https://uthan.onrender.com/)** (free hosting, so the first visit can take a minute)
+
+`Laravel` `React` `TypeScript` `Gemini` `LiveKit` `Docker`
+
+#### [Highs & Lows](https://highs-and-lows-demo.streamlit.app/) — AI Clip Finder for Bangla Talk Shows
+Turns Bangla audio or video into suggested short clips, using speech-to-text and LLM scoring (Gemma 4). A first feedback loop learns from an editor's choices and typed-in view counts. Built with Claude as an AI coding tool.
+
+**[Try the live demo](https://highs-and-lows-demo.streamlit.app/)**
+
+`Python` `Streamlit` `sherpa-onnx` `FFmpeg`
+
 #### Smart Meter Theft and Attack Detection — Undergraduate Thesis (2026)
-A machine-learning detector that combines network traffic and household power-usage patterns to flag meters worth inspecting. Tested on homes the model had not seen: 13 households, 2,284 readings, simulated attacks, ROC-AUC 0.868. I led the theft-detection work in a team of three.
+A machine-learning detector that combines network traffic and household power-usage patterns to flag meters worth inspecting. Tested on homes the model had not seen: 13 households, 2,284 readings, simulated attacks, ROC-AUC 0.868. I led the theft-detection work in a team of three and directed AI coding tools to build and test the detector.
 
 `Python` `scikit-learn` `Docker`
-
-#### [SkillBridge](https://github.com/Amirul026/SkillBridge) — Skill-Learning Platform
-Team project where mentors run courses and live sessions. I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
-
-`Laravel` `PHP` `React.js` `Vite` `MySQL`
 
 #### [Kisti Track](https://github.com/eushaahmed08/kisti-track) — Loan-Instalment Payment Tracker (prototype)
 Bangla web app that reads a mobile-payment SMS, blocks duplicate transactions, and shows the payment stage. The lender side is simulated. Built with AI assistance.
