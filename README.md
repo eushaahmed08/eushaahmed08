@@ -1,49 +1,55 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=61DAFB&height=120&section=header" width="100%">
+<img src="assets/header.svg" width="100%" alt="Eusha Ahmed Mahi, with an animation of a shortest-path search finding its way across a graph">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Eusha+Ahmed+Mahi;CS+Undergrad+%26+Competitive+Programmer;Backend-Leaning+Full-Stack+Dev" alt="Typing SVG" />
-</p>
+I'm a final-year CS student at Ahsanullah University of Science and Technology (AUST), graduating January 2027. I build and deploy web and AI software, using Claude as an AI coding tool. I like backend work and solving hard problems under time pressure, and competitive programming keeps my fundamentals sharp.
 
-<p align="center">
-  🎓 Graduating January 2027 — Ahsanullah University of Science and Technology (AUST)<br>
-  🧠 Data Structures & Algorithms · OOP · Systems Fundamentals<br>
-  🏆 ICPC Dhaka Regionalist 2025 & 2026 · Published researcher (ICEEICT 2024)
-</p>
+**Open to** software engineering internships and backend / full-stack roles in 2027.<br>
+**Email me:** [eushaahmed08@gmail.com](mailto:eushaahmed08@gmail.com)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=eushaahmed08&color=61DAFB&style=flat-square&label=Profile+Views" alt="Profile Views"/>
-</p>
+## Projects
 
----
+<a href="https://uthan.onrender.com/"><img src="assets/uthan.svg" width="100%" alt="Uthan, an AI learning platform. Open the live demo."></a>
 
-### 👋 About
+### Uthan: AI learning platform
 
-I'm a final-year CS student who builds and deploys web and AI software, using Claude as an AI coding tool. I like backend work and solving hard problems under time pressure, and I use competitive programming to keep my fundamentals sharp.
+Lessons with an AI helper that answers only from the lesson and shows the lines it used, plus quizzes and live video classes. I led this rebuild of my team project [SkillBridge](https://github.com/Amirul026/SkillBridge), using Claude as an AI coding tool. In the original, I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
 
-📌 **Open to** software engineering internships and backend / full-stack roles in 2027.
-📫 Best way to reach me: [eushaahmed08@gmail.com](mailto:eushaahmed08@gmail.com)
+**[Try the live demo](https://uthan.onrender.com/)** (free hosting, so the first visit can take a minute)
 
----
+`Laravel` `React` `TypeScript` `Gemini` `LiveKit` `Docker`
 
-### 🧰 Tech Stack
+<br>
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=cpp,c,cs,python,java,js,ts,php" />
+<a href="https://highs-and-lows-demo.streamlit.app/"><img src="assets/highs-and-lows.svg" width="100%" alt="Highs and Lows, an AI clip finder for Bangla talk shows. Open the live demo."></a>
 
-**Frontend & Mobile**<br>
-<img src="https://skillicons.dev/icons?i=react,flutter" />
+### Highs & Lows: AI clip finder for Bangla talk shows
 
-**Backend & Frameworks**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet" />
+Turns Bangla audio or video into suggested short clips, using speech-to-text and LLM scoring (Gemma 4). A first feedback loop learns from an editor's choices and typed-in view counts. Built with Claude as an AI coding tool.
 
-**Databases & Tools**<br>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase,docker,git" />
+**[Try the live demo](https://highs-and-lows-demo.streamlit.app/)**
 
----
+`Python` `Streamlit` `sherpa-onnx` `FFmpeg`
 
-### 🏆 Competitive Programming
+<br>
 
-> Peak ratings, auto-updated daily by a GitHub Action.
+<a href="https://github.com/eushaahmed08/smart-meter-attack-detection"><img src="assets/smart-meter.svg" width="100%" alt="Smart meter theft detection, my undergraduate thesis. Open the project page."></a>
+
+### Smart meter theft and attack detection: undergraduate thesis
+
+A machine-learning detector that combines network traffic and household power-usage patterns to flag meters worth inspecting. Tested on homes the model had not seen: 13 households, 2,284 readings, simulated attacks, ROC-AUC 0.868. I led the theft-detection work in a team of three and directed AI coding tools to build and test the detector.
+
+**[Watch the 85-second video and see the results](https://github.com/eushaahmed08/smart-meter-attack-detection)**
+
+`Python` `scikit-learn` `Docker`
+
+## Competitive programming
+
+<a href="https://bapsoj.org/contests/icpc-onsite-2026/standings"><img src="assets/icpc.svg" width="100%" alt="Ranked 76th of 276 teams at the ICPC Asia Dhaka Regional 2026 onsite contest. Each dot is one team."></a>
+
+- [ICPC Asia Dhaka Regional 2026 Onsite](https://bapsoj.org/contests/icpc-onsite-2026/standings): 76th of 276 (team AUST_0xDEADLEGACY)
+- [ICPC Dhaka Regional 2026 Preliminary](https://bapsoj.org/contests/icpc-26-preli/standings): 42nd
+- ICPC Dhaka Regional Site 2025: 122nd
+
+Peak ratings, updated daily by a GitHub Action:
 
 <!--CP_START-->
 | Platform | Handle | Peak Rating |
@@ -53,57 +59,11 @@ I'm a final-year CS student who builds and deploys web and AI software, using Cl
 | AtCoder | [eushaahmed08](https://atcoder.jp/users/eushaahmed08) | 367 |
 <!--CP_END-->
 
-**Achievements**
-- [ICPC Asia Dhaka Regional 2026 Onsite](https://bapsoj.org/contests/icpc-onsite-2026/standings) — Ranked 76th of 276 (team AUST_0xDEADLEGACY)
-- [ICPC Dhaka Regional 2026 Preliminary](https://bapsoj.org/contests/icpc-26-preli/standings) — Ranked 42nd
-- ICPC Dhaka Regional Site 2025 — Ranked 122nd
+## Skills
 
----
+<img src="assets/skills.svg" width="100%" alt="C++, Python, C, C#, Java, JavaScript, TypeScript, PHP, React, Flutter, Node.js, Express, Laravel, .NET, MySQL, MongoDB, Firebase, Docker, Git and Streamlit">
 
-### 🚀 Featured Projects
-
-#### [Uthan](https://uthan.onrender.com/) — AI Learning Platform
-Lessons with an AI helper that answers only from the lesson and shows the lines it used, plus quizzes and live video classes. I led this rebuild of my team project [SkillBridge](https://github.com/Amirul026/SkillBridge), using Claude as an AI coding tool. In the original, I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
-
-**[Try the live demo](https://uthan.onrender.com/)** (free hosting, so the first visit can take a minute)
-
-`Laravel` `React` `TypeScript` `Gemini` `LiveKit` `Docker`
-
-#### [Highs & Lows](https://highs-and-lows-demo.streamlit.app/) — AI Clip Finder for Bangla Talk Shows
-Turns Bangla audio or video into suggested short clips, using speech-to-text and LLM scoring (Gemma 4). A first feedback loop learns from an editor's choices and typed-in view counts. Built with Claude as an AI coding tool.
-
-**[Try the live demo](https://highs-and-lows-demo.streamlit.app/)**
-
-`Python` `Streamlit` `sherpa-onnx` `FFmpeg`
-
-#### Smart Meter Theft and Attack Detection — Undergraduate Thesis (2026)
-A machine-learning detector that combines network traffic and household power-usage patterns to flag meters worth inspecting. Tested on homes the model had not seen: 13 households, 2,284 readings, simulated attacks, ROC-AUC 0.868. I led the theft-detection work in a team of three and directed AI coding tools to build and test the detector.
-
-`Python` `scikit-learn` `Docker`
-
----
-
-### 📄 Publication
+## Publication
 
 **[A Deep Learning-Based Bengali Visual Question Answering System Using Contrastive Loss](https://www.researchgate.net/publication/380841233_A_Deep_Learning-Based_Bengali_Visual_Question_Answering_System_Using_Contrastive_Loss)**
 *ICEEICT 2024* — a multimodal model that uses contrastive loss to improve visual-text alignment.
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=eushaahmed08&hide_border=true" height="165" alt="GitHub streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eushaahmed08&layout=compact&hide_border=true&card_width=320" height="165" alt="Top languages"/>
-</p>
-
----
-
-### 📫 Connect
-
-<p align="center">
-  <a href="mailto:eushaahmed08@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/eushaahmed08"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=61DAFB&height=100&section=footer" width="100%">
