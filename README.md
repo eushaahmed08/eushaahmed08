@@ -1,5 +1,3 @@
-<img src="assets/header.svg" width="100%" alt="">
-
 <p align="center">
   <img src="assets/typing.svg" alt="Hi, I'm Eusha Ahmed Mahi. CS undergrad and competitive programmer. Backend-leaning full-stack dev.">
 </p>
@@ -14,9 +12,9 @@
 
 ### <img src="assets/wave.svg" width="26" height="26" alt=""> About
 
-I'm a final-year CS student who builds and deploys web and AI software, using Claude as an AI coding tool. I like backend work and solving hard problems under time pressure, and I use competitive programming to keep my fundamentals sharp.
+I'm a final-year CS student who builds and deploys web and AI software. I like backend work and solving hard problems under time pressure, and I use competitive programming to keep my fundamentals sharp.
 
-📌 **Open to** software engineering internships and backend / full-stack roles in 2027.<br>
+📌 **Open to** software engineering internships, backend / full-stack roles and research work in 2027.<br>
 📫 Best way to reach me: [eushaahmed08@gmail.com](mailto:eushaahmed08@gmail.com)
 
 ---
@@ -39,6 +37,8 @@ I'm a final-year CS student who builds and deploys web and AI software, using Cl
 
 ### <img src="assets/trophy.svg" width="26" height="26" alt=""> Competitive Programming
 
+<img src="assets/shortest-path.svg" width="300" align="right" alt="A shortest-path search finds its way across a graph">
+
 > Peak ratings, auto-updated daily by a GitHub Action.
 
 <!--CP_START-->
@@ -59,13 +59,17 @@ I'm a final-year CS student who builds and deploys web and AI software, using Cl
 ### <img src="assets/rocket.svg" width="26" height="26" alt=""> Featured Projects
 
 #### <img src="assets/books.svg" width="22" height="22" alt=""> [Uthan](https://uthan.onrender.com/) — AI Learning Platform
-Lessons with an AI helper that answers only from the lesson and shows the lines it used, plus quizzes and live video classes. I led this rebuild of my team project [SkillBridge](https://github.com/Amirul026/SkillBridge), using Claude as an AI coding tool. In the original, I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
+<img src="assets/ask.svg" width="160" align="right" alt="A question is asked, and the lesson lines used in the answer light up">
+
+Lessons with an AI helper that answers only from the lesson and shows the lines it used, plus quizzes and live video classes. I led this rebuild of my team project [SkillBridge](https://github.com/Amirul026/SkillBridge). In the original, I built the video sessions, image uploads, and CI checks, and contributed to the login and course APIs.
 
 **[Try the live demo](https://uthan.onrender.com/)** (free hosting, so the first visit can take a minute)
 
 `Laravel` `React` `TypeScript` `Gemini` `LiveKit` `Docker`
 
 #### <img src="assets/mic.svg" width="22" height="22" alt=""> [Highs & Lows](https://highs-and-lows-demo.streamlit.app/) — AI Clip Finder for Bangla Talk Shows
+<img src="assets/clips.svg" width="160" align="right" alt="A playhead marks clips in a recording">
+
 Turns Bangla audio or video into suggested short clips, using speech-to-text and LLM scoring (Gemma 4). A first feedback loop learns from an editor's choices and typed-in view counts. Built with Claude as an AI coding tool.
 
 **[Try the live demo](https://highs-and-lows-demo.streamlit.app/)**
@@ -73,6 +77,8 @@ Turns Bangla audio or video into suggested short clips, using speech-to-text and
 `Python` `Streamlit` `sherpa-onnx` `FFmpeg`
 
 #### <img src="assets/bolt.svg" width="22" height="22" alt=""> [Smart Meter Theft and Attack Detection](https://github.com/eushaahmed08/smart-meter-attack-detection) — Undergraduate Thesis (2026)
+<img src="assets/meter.svg" width="160" align="right" alt="A meter reports less than was used and gets flagged">
+
 A machine-learning detector that combines network traffic and household power-usage patterns to flag meters worth inspecting. Tested on homes the model had not seen: 13 households, 2,284 readings, simulated attacks, ROC-AUC 0.868. I led the theft-detection work in a team of three and directed AI coding tools to build and test the detector.
 
 **[Watch the 85-second video](https://github.com/eushaahmed08/smart-meter-attack-detection)**
